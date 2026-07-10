@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-label="Camila Alves">
+  <defs>
+    <linearGradient id="g201equipe" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3A2A5C"/><stop offset="1" stop-color="#7A5AA6"/>
+    </linearGradient>
+    <radialGradient id="g201equipes" cx="50%" cy="18%" r="80%">
+      <stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g201equipe)"/>
+  <rect width="600" height="800" fill="url(#g201equipes)"/>
+  <g><ellipse cx="132" cy="272" rx="46" ry="54" fill="#FFD166"/><path d="M132 326 l-5 8 h10 z" fill="#FFD166"/><path d="M132 334 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="116" cy="256" rx="13" ry="18" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="204" cy="224" rx="34" ry="40" fill="#FF7A59"/><path d="M204 264 l-5 8 h10 z" fill="#FF7A59"/><path d="M204 272 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="192" cy="212" rx="10" ry="14" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="456" cy="320" rx="52" ry="61" fill="#FFF6F1"/><path d="M456 381 l-5 8 h10 z" fill="#FFF6F1"/><path d="M456 389 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="438" cy="302" rx="15" ry="21" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="396" cy="240" rx="30" ry="35" fill="#FFD166"/><path d="M396 275 l-5 8 h10 z" fill="#FFD166"/><path d="M396 283 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="386" cy="230" rx="8" ry="12" fill="#ffffff" opacity=".35"/></g>
+  <circle cx="68" cy="731" r="4.4" fill="#FFF6F1" opacity="0.74"/>
+  <circle cx="481" cy="635" r="4.4" fill="#FFF6F1" opacity="0.78"/>
+  <rect x="142" y="580" width="4" height="8" rx="1.5" fill="#C9A7FF" opacity="0.46" transform="rotate(274 142 580)"/>
+  <rect x="14" y="306" width="5" height="10" rx="1.5" fill="#FF7A59" opacity="0.48" transform="rotate(285 14 306)"/>
+  <circle cx="493" cy="681" r="5.0" fill="#FF7A59" opacity="0.73"/>
+  <circle cx="512" cy="551" r="5.6" fill="#5AC8A8" opacity="0.59"/>
+  <circle cx="547" cy="355" r="4.4" fill="#5AC8A8" opacity="0.36"/>
+  <rect x="41" y="428" width="4" height="8" rx="1.5" fill="#FFF6F1" opacity="0.56" transform="rotate(103 41 428)"/>
+  <rect x="517" y="12" width="9" height="18" rx="1.5" fill="#FFF6F1" opacity="0.66" transform="rotate(302 517 12)"/>
+  <rect x="274" y="350" width="6" height="12" rx="1.5" fill="#FFD166" opacity="0.37" transform="rotate(300 274 350)"/>
+  <rect x="501" y="444" width="6" height="12" rx="1.5" fill="#5AC8A8" opacity="0.77" transform="rotate(292 501 444)"/>
+  <rect x="74" y="381" width="8" height="16" rx="1.5" fill="#5AC8A8" opacity="0.74" transform="rotate(91 74 381)"/>
+  <rect x="38" y="548" width="7" height="14" rx="1.5" fill="#FFF6F1" opacity="0.35" transform="rotate(231 38 548)"/>
+  <circle cx="505" cy="792" r="5.0" fill="#C9A7FF" opacity="0.53"/>
+  <circle cx="175" cy="58" r="4.4" fill="#FFD166" opacity="0.41"/>
+  <circle cx="2" cy="366" r="5.6" fill="#C9A7FF" opacity="0.74"/>
+  <rect x="210" y="312" width="9" height="18" rx="1.5" fill="#5AC8A8" opacity="0.56" transform="rotate(25 210 312)"/>
+  <rect x="191" y="412" width="5" height="10" rx="1.5" fill="#C9A7FF" opacity="0.84" transform="rotate(217 191 412)"/>
+  <rect x="244" y="179" width="4" height="8" rx="1.5" fill="#5AC8A8" opacity="0.8" transform="rotate(260 244 179)"/>
+  <circle cx="147" cy="557" r="4.4" fill="#5AC8A8" opacity="0.5"/>
+  <circle cx="141" cy="44" r="2.5" fill="#5AC8A8" opacity="0.4"/>
+  <circle cx="547" cy="286" r="5.6" fill="#FFD166" opacity="0.85"/>
+  <circle cx="488" cy="172" r="2.5" fill="#C9A7FF" opacity="0.7"/>
+  <rect x="104" y="711" width="9" height="18" rx="1.5" fill="#FFD166" opacity="0.44" transform="rotate(340 104 711)"/>
+  <circle cx="276" cy="103" r="4.4" fill="#C9A7FF" opacity="0.46"/>
+  <circle cx="27" cy="502" r="5.0" fill="#FFD166" opacity="0.67"/>
+  <g transform="translate(300.0 576.0)" text-anchor="middle">
+    <text y="0" font-family="Poppins, sans-serif" font-size="34" font-weight="800" fill="#ffffff" opacity=".95">Camila Alves</text>
+    <text y="30" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#ffffff" opacity=".8">Era Uma Vez · Casa de Festas</text>
+  </g>
+</svg>

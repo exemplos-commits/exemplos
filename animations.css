@@ -1,0 +1,63 @@
+/* =====================================================================
+   ANIMATIONS.CSS  —  Keyframes e utilitários de movimento
+   ===================================================================== */
+
+/* ---------- Keyframes ---------- */
+@keyframes fadeInUp   { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+@keyframes fadeIn     { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideInL   { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: none; } }
+@keyframes slideInR   { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: none; } }
+@keyframes zoomIn     { from { opacity: 0; transform: scale(.9); } to { opacity: 1; transform: scale(1); } }
+
+@keyframes floatSlow  { from { transform: translateY(0); } to { transform: translateY(-22px); } }
+@keyframes floatY     { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+@keyframes twinkle    { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .4; transform: scale(.82); } }
+@keyframes scrollDot  { 0% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(10px); } }
+
+@keyframes ripple     { to { transform: scale(3.2); opacity: 0; } }
+@keyframes shimmer    { 0% { background-position: 100% 0; } 100% { background-position: -100% 0; } }
+@keyframes loadBar    { 0% { transform: translateX(-120%); } 100% { transform: translateX(360%); } }
+
+@keyframes pulseRing {
+  0%   { box-shadow: 0 0 0 0 rgba(37,211,102,.55), var(--shadow-md); }
+  70%  { box-shadow: 0 0 0 16px rgba(37,211,102,0), var(--shadow-md); }
+  100% { box-shadow: 0 0 0 0 rgba(37,211,102,0), var(--shadow-md); }
+}
+
+@keyframes starDrift {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-40px); }
+}
+
+/* ---------- Scroll Reveal (ativado por animations.js) ---------- */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .7s var(--ease), transform .7s var(--ease);
+  will-change: opacity, transform;
+}
+[data-reveal="left"]  { transform: translateX(-40px); }
+[data-reveal="right"] { transform: translateX(40px); }
+[data-reveal="zoom"]  { transform: scale(.92); }
+[data-reveal].is-revealed { opacity: 1; transform: none; }
+
+/* Atraso escalonado para grupos */
+[data-reveal-delay="1"] { transition-delay: .08s; }
+[data-reveal-delay="2"] { transition-delay: .16s; }
+[data-reveal-delay="3"] { transition-delay: .24s; }
+[data-reveal-delay="4"] { transition-delay: .32s; }
+[data-reveal-delay="5"] { transition-delay: .40s; }
+[data-reveal-delay="6"] { transition-delay: .48s; }
+
+/* ---------- Utilitários pontuais ---------- */
+.anim-float { animation: floatY 5s var(--ease) infinite; }
+.anim-twinkle { animation: twinkle 2s ease infinite; }
+
+/* Hover elegante padrão para elementos interativos */
+.hover-lift { transition: transform var(--t-base), box-shadow var(--t-base); }
+.hover-lift:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
+  .anim-float, .anim-twinkle, .hero__glow, .floaty--whats { animation: none !important; }
+}

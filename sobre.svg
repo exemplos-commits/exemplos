@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1120" viewBox="0 0 900 1120" role="img" aria-label="Onde Histórias Nascem">
+  <defs>
+    <linearGradient id="g42banner" x1="0" y1="0" x2="900" y2="1120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#251938"/><stop offset="1" stop-color="#3A2A5C"/>
+    </linearGradient>
+    <radialGradient id="g42banners" cx="50%" cy="18%" r="80%">
+      <stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1120" fill="url(#g42banner)"/>
+  <rect width="900" height="1120" fill="url(#g42banners)"/>
+  <g><ellipse cx="198" cy="380" rx="46" ry="54" fill="#FF7A59"/><path d="M198 434 l-5 8 h10 z" fill="#FF7A59"/><path d="M198 442 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="182" cy="364" rx="13" ry="18" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="306" cy="313" rx="34" ry="40" fill="#FFD166"/><path d="M306 353 l-5 8 h10 z" fill="#FFD166"/><path d="M306 361 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="294" cy="301" rx="10" ry="14" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="684" cy="448" rx="52" ry="61" fill="#C9A7FF"/><path d="M684 509 l-5 8 h10 z" fill="#C9A7FF"/><path d="M684 517 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="666" cy="430" rx="15" ry="21" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="594" cy="336" rx="30" ry="35" fill="#FF7A59"/><path d="M594 371 l-5 8 h10 z" fill="#FF7A59"/><path d="M594 379 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="584" cy="326" rx="8" ry="12" fill="#ffffff" opacity=".35"/></g>
+  <rect x="654" y="228" width="9" height="18" rx="1.5" fill="#FF7A59" opacity="0.47" transform="rotate(140 654 228)"/>
+  <rect x="754" y="209" width="4" height="8" rx="1.5" fill="#5AC8A8" opacity="0.56" transform="rotate(302 754 209)"/>
+  <rect x="95" y="447" width="8" height="16" rx="1.5" fill="#FFD166" opacity="0.36" transform="rotate(308 95 447)"/>
+  <rect x="733" y="1116" width="5" height="10" rx="1.5" fill="#C9A7FF" opacity="0.64" transform="rotate(229 733 1116)"/>
+  <circle cx="777" cy="326" r="3.8" fill="#C9A7FF" opacity="0.43"/>
+  <circle cx="104" cy="189" r="2.5" fill="#C9A7FF" opacity="0.77"/>
+  <circle cx="826" cy="88" r="5.0" fill="#C9A7FF" opacity="0.84"/>
+  <rect x="80" y="600" width="6" height="12" rx="1.5" fill="#5AC8A8" opacity="0.45" transform="rotate(295 80 600)"/>
+  <circle cx="46" cy="466" r="2.5" fill="#FFF6F1" opacity="0.78"/>
+  <circle cx="284" cy="928" r="3.1" fill="#FFF6F1" opacity="0.53"/>
+  <rect x="718" y="146" width="9" height="18" rx="1.5" fill="#5AC8A8" opacity="0.62" transform="rotate(87 718 146)"/>
+  <rect x="167" y="946" width="6" height="12" rx="1.5" fill="#C9A7FF" opacity="0.69" transform="rotate(327 167 946)"/>
+  <circle cx="701" cy="664" r="3.1" fill="#FF7A59" opacity="0.75"/>
+  <circle cx="274" cy="135" r="5.0" fill="#FFD166" opacity="0.46"/>
+  <circle cx="405" cy="939" r="3.8" fill="#FFD166" opacity="0.47"/>
+  <rect x="764" y="877" width="7" height="14" rx="1.5" fill="#5AC8A8" opacity="0.46" transform="rotate(185 764 877)"/>
+  <rect x="521" y="1010" width="4" height="8" rx="1.5" fill="#FF7A59" opacity="0.43" transform="rotate(56 521 1010)"/>
+  <circle cx="811" cy="864" r="2.5" fill="#5AC8A8" opacity="0.54"/>
+  <circle cx="541" cy="514" r="2.5" fill="#5AC8A8" opacity="0.71"/>
+  <rect x="787" y="696" width="6" height="12" rx="1.5" fill="#FF7A59" opacity="0.43" transform="rotate(222 787 696)"/>
+  <circle cx="739" cy="539" r="3.1" fill="#5AC8A8" opacity="0.81"/>
+  <rect x="861" y="1039" width="5" height="10" rx="1.5" fill="#5AC8A8" opacity="0.54" transform="rotate(78 861 1039)"/>
+  <rect x="552" y="1086" width="8" height="16" rx="1.5" fill="#FF7A59" opacity="0.59" transform="rotate(165 552 1086)"/>
+  <rect x="371" y="629" width="4" height="8" rx="1.5" fill="#FFD166" opacity="0.79" transform="rotate(123 371 629)"/>
+  <circle cx="87" cy="995" r="5.0" fill="#FF7A59" opacity="0.41"/>
+  <rect x="562" y="338" width="8" height="16" rx="1.5" fill="#FFF6F1" opacity="0.56" transform="rotate(310 562 338)"/>
+  <g transform="translate(450.0 806.4)" text-anchor="middle">
+    <text y="0" font-family="Poppins, sans-serif" font-size="34" font-weight="800" fill="#ffffff" opacity=".95">Onde Histórias Nascem</text>
+    <text y="30" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#ffffff" opacity=".8">Era Uma Vez · Casa de Festas</text>
+  </g>
+</svg>

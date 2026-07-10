@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-label="Rafael Nunes">
+  <defs>
+    <linearGradient id="g202equipe" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3A2A5C"/><stop offset="1" stop-color="#7A5AA6"/>
+    </linearGradient>
+    <radialGradient id="g202equipes" cx="50%" cy="18%" r="80%">
+      <stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g202equipe)"/>
+  <rect width="600" height="800" fill="url(#g202equipes)"/>
+  <g><ellipse cx="132" cy="272" rx="46" ry="54" fill="#FFD166"/><path d="M132 326 l-5 8 h10 z" fill="#FFD166"/><path d="M132 334 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="116" cy="256" rx="13" ry="18" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="204" cy="224" rx="34" ry="40" fill="#FF7A59"/><path d="M204 264 l-5 8 h10 z" fill="#FF7A59"/><path d="M204 272 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="192" cy="212" rx="10" ry="14" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="456" cy="320" rx="52" ry="61" fill="#FFF6F1"/><path d="M456 381 l-5 8 h10 z" fill="#FFF6F1"/><path d="M456 389 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="438" cy="302" rx="15" ry="21" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="396" cy="240" rx="30" ry="35" fill="#FFD166"/><path d="M396 275 l-5 8 h10 z" fill="#FFD166"/><path d="M396 283 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="386" cy="230" rx="8" ry="12" fill="#ffffff" opacity=".35"/></g>
+  <circle cx="394" cy="660" r="4.4" fill="#C9A7FF" opacity="0.45"/>
+  <circle cx="57" cy="438" r="4.4" fill="#C9A7FF" opacity="0.8"/>
+  <rect x="206" y="243" width="9" height="18" rx="1.5" fill="#C9A7FF" opacity="0.73" transform="rotate(312 206 243)"/>
+  <rect x="411" y="334" width="5" height="10" rx="1.5" fill="#C9A7FF" opacity="0.58" transform="rotate(217 411 334)"/>
+  <circle cx="534" cy="254" r="4.4" fill="#FFF6F1" opacity="0.79"/>
+  <circle cx="277" cy="46" r="5.6" fill="#FFD166" opacity="0.37"/>
+  <rect x="11" y="181" width="5" height="10" rx="1.5" fill="#FFD166" opacity="0.53" transform="rotate(63 11 181)"/>
+  <circle cx="202" cy="446" r="3.8" fill="#FFD166" opacity="0.53"/>
+  <rect x="299" y="344" width="5" height="10" rx="1.5" fill="#C9A7FF" opacity="0.73" transform="rotate(178 299 344)"/>
+  <rect x="393" y="400" width="8" height="16" rx="1.5" fill="#5AC8A8" opacity="0.52" transform="rotate(177 393 400)"/>
+  <circle cx="246" cy="569" r="3.8" fill="#FFF6F1" opacity="0.84"/>
+  <rect x="15" y="82" width="7" height="14" rx="1.5" fill="#5AC8A8" opacity="0.84" transform="rotate(291 15 82)"/>
+  <circle cx="294" cy="755" r="3.8" fill="#FFD166" opacity="0.69"/>
+  <circle cx="131" cy="573" r="5.6" fill="#FFD166" opacity="0.58"/>
+  <rect x="55" y="15" width="6" height="12" rx="1.5" fill="#FFD166" opacity="0.57" transform="rotate(332 55 15)"/>
+  <rect x="27" y="511" width="5" height="10" rx="1.5" fill="#FF7A59" opacity="0.75" transform="rotate(289 27 511)"/>
+  <rect x="63" y="667" width="7" height="14" rx="1.5" fill="#FF7A59" opacity="0.35" transform="rotate(196 63 667)"/>
+  <rect x="534" y="697" width="5" height="10" rx="1.5" fill="#FF7A59" opacity="0.58" transform="rotate(211 534 697)"/>
+  <rect x="553" y="260" width="7" height="14" rx="1.5" fill="#C9A7FF" opacity="0.74" transform="rotate(124 553 260)"/>
+  <rect x="482" y="618" width="4" height="8" rx="1.5" fill="#FFD166" opacity="0.58" transform="rotate(115 482 618)"/>
+  <rect x="84" y="567" width="4" height="8" rx="1.5" fill="#FFD166" opacity="0.56" transform="rotate(21 84 567)"/>
+  <circle cx="320" cy="518" r="5.0" fill="#5AC8A8" opacity="0.54"/>
+  <rect x="577" y="499" width="6" height="12" rx="1.5" fill="#FFF6F1" opacity="0.47" transform="rotate(78 577 499)"/>
+  <rect x="564" y="550" width="7" height="14" rx="1.5" fill="#5AC8A8" opacity="0.54" transform="rotate(253 564 550)"/>
+  <rect x="257" y="251" width="9" height="18" rx="1.5" fill="#FFF6F1" opacity="0.62" transform="rotate(251 257 251)"/>
+  <rect x="285" y="225" width="8" height="16" rx="1.5" fill="#FFF6F1" opacity="0.66" transform="rotate(213 285 225)"/>
+  <g transform="translate(300.0 576.0)" text-anchor="middle">
+    <text y="0" font-family="Poppins, sans-serif" font-size="34" font-weight="800" fill="#ffffff" opacity=".95">Rafael Nunes</text>
+    <text y="30" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#ffffff" opacity=".8">Era Uma Vez · Casa de Festas</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="840" viewBox="0 0 800 840" role="img" aria-label="Nossos Clientes">
+  <defs>
+    <linearGradient id="g5clientes" x1="0" y1="0" x2="800" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7A59"/><stop offset="1" stop-color="#F58B7A"/>
+    </linearGradient>
+    <radialGradient id="g5clientess" cx="50%" cy="18%" r="80%">
+      <stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="840" fill="url(#g5clientes)"/>
+  <rect width="800" height="840" fill="url(#g5clientess)"/>
+  <g><ellipse cx="176" cy="285" rx="46" ry="54" fill="#FFD166"/><path d="M176 339 l-5 8 h10 z" fill="#FFD166"/><path d="M176 347 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="160" cy="269" rx="13" ry="18" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="272" cy="235" rx="34" ry="40" fill="#FFE29A"/><path d="M272 275 l-5 8 h10 z" fill="#FFE29A"/><path d="M272 283 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="260" cy="223" rx="10" ry="14" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="608" cy="336" rx="52" ry="61" fill="#FFF6F1"/><path d="M608 397 l-5 8 h10 z" fill="#FFF6F1"/><path d="M608 405 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="590" cy="318" rx="15" ry="21" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="528" cy="252" rx="30" ry="35" fill="#FFD166"/><path d="M528 287 l-5 8 h10 z" fill="#FFD166"/><path d="M528 295 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="518" cy="242" rx="8" ry="12" fill="#ffffff" opacity=".35"/></g>
+  <rect x="637" y="261" width="9" height="18" rx="1.5" fill="#FFF6F1" opacity="0.81" transform="rotate(333 637 261)"/>
+  <rect x="476" y="794" width="9" height="18" rx="1.5" fill="#FFD166" opacity="0.8" transform="rotate(26 476 794)"/>
+  <rect x="380" y="480" width="7" height="14" rx="1.5" fill="#FFD166" opacity="0.4" transform="rotate(278 380 480)"/>
+  <circle cx="13" cy="748" r="4.4" fill="#FFD166" opacity="0.44"/>
+  <rect x="163" y="780" width="5" height="10" rx="1.5" fill="#FF7A59" opacity="0.66" transform="rotate(316 163 780)"/>
+  <rect x="135" y="1" width="5" height="10" rx="1.5" fill="#FF7A59" opacity="0.83" transform="rotate(110 135 1)"/>
+  <rect x="170" y="296" width="5" height="10" rx="1.5" fill="#FFF6F1" opacity="0.79" transform="rotate(276 170 296)"/>
+  <circle cx="186" cy="707" r="4.4" fill="#FFD166" opacity="0.36"/>
+  <rect x="169" y="149" width="4" height="8" rx="1.5" fill="#FFF6F1" opacity="0.5" transform="rotate(169 169 149)"/>
+  <circle cx="610" cy="694" r="2.5" fill="#FFF6F1" opacity="0.53"/>
+  <rect x="492" y="713" width="5" height="10" rx="1.5" fill="#FFF6F1" opacity="0.59" transform="rotate(246 492 713)"/>
+  <rect x="58" y="262" width="9" height="18" rx="1.5" fill="#FF7A59" opacity="0.77" transform="rotate(183 58 262)"/>
+  <rect x="562" y="806" width="6" height="12" rx="1.5" fill="#C9A7FF" opacity="0.64" transform="rotate(192 562 806)"/>
+  <rect x="463" y="47" width="8" height="16" rx="1.5" fill="#FFD166" opacity="0.41" transform="rotate(100 463 47)"/>
+  <circle cx="473" cy="352" r="3.8" fill="#5AC8A8" opacity="0.48"/>
+  <rect x="110" y="603" width="6" height="12" rx="1.5" fill="#FFF6F1" opacity="0.57" transform="rotate(18 110 603)"/>
+  <circle cx="213" cy="348" r="5.0" fill="#5AC8A8" opacity="0.81"/>
+  <circle cx="282" cy="719" r="2.5" fill="#5AC8A8" opacity="0.69"/>
+  <circle cx="181" cy="817" r="5.6" fill="#FF7A59" opacity="0.71"/>
+  <circle cx="495" cy="165" r="2.5" fill="#FF7A59" opacity="0.62"/>
+  <circle cx="32" cy="243" r="3.8" fill="#5AC8A8" opacity="0.58"/>
+  <rect x="149" y="57" width="7" height="14" rx="1.5" fill="#FF7A59" opacity="0.77" transform="rotate(171 149 57)"/>
+  <circle cx="749" cy="577" r="5.6" fill="#FFD166" opacity="0.4"/>
+  <rect x="381" y="152" width="7" height="14" rx="1.5" fill="#FF7A59" opacity="0.42" transform="rotate(150 381 152)"/>
+  <circle cx="534" cy="464" r="5.6" fill="#C9A7FF" opacity="0.59"/>
+  <rect x="481" y="413" width="4" height="8" rx="1.5" fill="#FFD166" opacity="0.76" transform="rotate(193 481 413)"/>
+  <g transform="translate(400.0 604.8)" text-anchor="middle">
+    <text y="0" font-family="Poppins, sans-serif" font-size="34" font-weight="800" fill="#ffffff" opacity=".95">Nossos Clientes</text>
+    <text y="30" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#ffffff" opacity=".8">Era Uma Vez · Casa de Festas</text>
+  </g>
+</svg>

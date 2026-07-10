@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-label="">
+  <defs>
+    <linearGradient id="g99banner" x1="0" y1="0" x2="1400" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#251938"/><stop offset="1" stop-color="#3A2A5C"/>
+    </linearGradient>
+    <radialGradient id="g99banners" cx="50%" cy="18%" r="80%">
+      <stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#g99banner)"/>
+  <rect width="1400" height="900" fill="url(#g99banners)"/>
+  <g><ellipse cx="308" cy="306" rx="46" ry="54" fill="#FF7A59"/><path d="M308 360 l-5 8 h10 z" fill="#FF7A59"/><path d="M308 368 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="292" cy="290" rx="13" ry="18" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="476" cy="252" rx="34" ry="40" fill="#FFD166"/><path d="M476 292 l-5 8 h10 z" fill="#FFD166"/><path d="M476 300 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="464" cy="240" rx="10" ry="14" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="1064" cy="360" rx="52" ry="61" fill="#C9A7FF"/><path d="M1064 421 l-5 8 h10 z" fill="#C9A7FF"/><path d="M1064 429 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="1046" cy="342" rx="15" ry="21" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="924" cy="270" rx="30" ry="35" fill="#FF7A59"/><path d="M924 305 l-5 8 h10 z" fill="#FF7A59"/><path d="M924 313 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="914" cy="260" rx="8" ry="12" fill="#ffffff" opacity=".35"/></g>
+  <rect x="827" y="389" width="8" height="16" rx="1.5" fill="#FFD166" opacity="0.47" transform="rotate(91 827 389)"/>
+  <rect x="177" y="257" width="8" height="16" rx="1.5" fill="#C9A7FF" opacity="0.7" transform="rotate(350 177 257)"/>
+  <circle cx="1277" cy="501" r="4.4" fill="#FFD166" opacity="0.64"/>
+  <circle cx="794" cy="882" r="3.1" fill="#FFD166" opacity="0.68"/>
+  <circle cx="169" cy="733" r="5.6" fill="#5AC8A8" opacity="0.58"/>
+  <rect x="87" y="275" width="4" height="8" rx="1.5" fill="#5AC8A8" opacity="0.45" transform="rotate(217 87 275)"/>
+  <circle cx="946" cy="531" r="5.0" fill="#FFD166" opacity="0.84"/>
+  <rect x="264" y="221" width="9" height="18" rx="1.5" fill="#FFD166" opacity="0.65" transform="rotate(226 264 221)"/>
+  <circle cx="1030" cy="676" r="2.5" fill="#FFD166" opacity="0.36"/>
+  <rect x="1400" y="839" width="4" height="8" rx="1.5" fill="#C9A7FF" opacity="0.67" transform="rotate(217 1400 839)"/>
+  <circle cx="634" cy="632" r="4.4" fill="#FF7A59" opacity="0.42"/>
+  <circle cx="411" cy="806" r="5.6" fill="#FF7A59" opacity="0.57"/>
+  <rect x="258" y="362" width="4" height="8" rx="1.5" fill="#C9A7FF" opacity="0.72" transform="rotate(67 258 362)"/>
+  <rect x="1245" y="418" width="4" height="8" rx="1.5" fill="#FF7A59" opacity="0.42" transform="rotate(60 1245 418)"/>
+  <circle cx="363" cy="419" r="3.1" fill="#FFD166" opacity="0.51"/>
+  <rect x="479" y="866" width="4" height="8" rx="1.5" fill="#FFF6F1" opacity="0.44" transform="rotate(185 479 866)"/>
+  <circle cx="1026" cy="294" r="5.0" fill="#FF7A59" opacity="0.52"/>
+  <rect x="817" y="344" width="7" height="14" rx="1.5" fill="#C9A7FF" opacity="0.76" transform="rotate(212 817 344)"/>
+  <rect x="371" y="900" width="6" height="12" rx="1.5" fill="#FF7A59" opacity="0.74" transform="rotate(204 371 900)"/>
+  <circle cx="637" cy="874" r="5.6" fill="#FFD166" opacity="0.4"/>
+  <rect x="447" y="782" width="7" height="14" rx="1.5" fill="#FFD166" opacity="0.57" transform="rotate(151 447 782)"/>
+  <circle cx="896" cy="431" r="2.5" fill="#FFF6F1" opacity="0.5"/>
+  <circle cx="977" cy="546" r="3.8" fill="#FFD166" opacity="0.79"/>
+  <circle cx="1348" cy="846" r="3.1" fill="#5AC8A8" opacity="0.54"/>
+  <circle cx="398" cy="388" r="3.1" fill="#FFF6F1" opacity="0.35"/>
+  <circle cx="604" cy="870" r="5.6" fill="#FFD166" opacity="0.44"/>
+  <g transform="translate(700.0 648.0)" text-anchor="middle">
+    <text y="0" font-family="Poppins, sans-serif" font-size="34" font-weight="800" fill="#ffffff" opacity=".95"></text>
+    <text y="30" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#ffffff" opacity=".8">Era Uma Vez · Casa de Festas</text>
+  </g>
+</svg>

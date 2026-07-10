@@ -1,0 +1,86 @@
+/* =====================================================================
+   RESPONSIVE.CSS  —  Adaptação a todos os tamanhos de tela
+   Desktop, notebook, tablet/iPad, celulares, TV 4K e ultrawide.
+   ===================================================================== */
+
+/* ---------- Telas muito grandes: TV 4K / Ultrawide ---------- */
+@media (min-width: 1800px) {
+  :root { --container: 1440px; }
+  html { font-size: 18px; }
+}
+@media (min-width: 2400px) {
+  :root { --container: 1680px; }
+  html { font-size: 20px; }
+}
+
+/* ---------- Notebook / desktop pequeno ---------- */
+@media (max-width: 1100px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- Tablet / iPad ---------- */
+@media (max-width: 900px) {
+  .header-actions .btn span { display: none; } /* botão vira ícone */
+
+  /* Menu vira off-canvas */
+  .nav-toggle { display: flex; }
+  .main-nav {
+    position: fixed; inset: 0 0 0 auto;
+    width: min(340px, 84vw);
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: var(--sp-2);
+    padding: calc(70px + var(--sp-5)) var(--sp-5) var(--sp-5);
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    transform: translateX(105%);
+    transition: transform var(--t-base);
+    z-index: var(--z-header);
+    overflow-y: auto;
+  }
+  body.nav-open .main-nav { transform: translateX(0); }
+  .main-nav a { font-size: 1.05rem; padding: .9rem 1rem; border-radius: var(--r-md); }
+  .site-header[data-transparent="true"] .main-nav a { color: var(--color-text); }
+  .site-header[data-transparent="true"] .main-nav a:hover { background: var(--color-primary-soft); color: var(--color-primary); }
+
+  /* Overlay atrás do menu */
+  .nav-overlay {
+    position: fixed; inset: 0; z-index: calc(var(--z-header) - 1);
+    background: rgba(15,10,25,.5);
+    opacity: 0; visibility: hidden;
+    transition: opacity var(--t-base), visibility var(--t-base);
+  }
+  body.nav-open .nav-overlay { opacity: 1; visibility: visible; }
+
+  .form-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: var(--sp-6) var(--sp-5); }
+}
+
+/* ---------- Celulares ---------- */
+@media (max-width: 640px) {
+  .top-strip { display: none; } /* libera espaço no topo */
+
+  .hero { min-height: 88vh; text-align: left; }
+  .hero__actions { flex-direction: column; align-items: stretch; }
+  .hero__actions .btn { width: 100%; }
+  .stats { grid-template-columns: 1fr 1fr; }
+
+  .gallery-grid { columns: 2 150px; }
+  .gallery-filters { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; padding-bottom: .5rem; }
+
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+
+  .cta-band { border-radius: var(--r-lg); }
+}
+
+@media (max-width: 400px) {
+  .stats { grid-template-columns: 1fr; }
+  .gallery-grid { columns: 1; }
+}
+
+/* ---------- Telas baixas em paisagem ---------- */
+@media (max-height: 520px) and (orientation: landscape) {
+  .hero { min-height: 120vh; }
+}

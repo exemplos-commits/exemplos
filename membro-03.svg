@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-label="Beatriz Lima">
+  <defs>
+    <linearGradient id="g203equipe" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3A2A5C"/><stop offset="1" stop-color="#7A5AA6"/>
+    </linearGradient>
+    <radialGradient id="g203equipes" cx="50%" cy="18%" r="80%">
+      <stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g203equipe)"/>
+  <rect width="600" height="800" fill="url(#g203equipes)"/>
+  <g><ellipse cx="132" cy="272" rx="46" ry="54" fill="#FFD166"/><path d="M132 326 l-5 8 h10 z" fill="#FFD166"/><path d="M132 334 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="116" cy="256" rx="13" ry="18" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="204" cy="224" rx="34" ry="40" fill="#FF7A59"/><path d="M204 264 l-5 8 h10 z" fill="#FF7A59"/><path d="M204 272 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="192" cy="212" rx="10" ry="14" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="456" cy="320" rx="52" ry="61" fill="#FFF6F1"/><path d="M456 381 l-5 8 h10 z" fill="#FFF6F1"/><path d="M456 389 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="438" cy="302" rx="15" ry="21" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="396" cy="240" rx="30" ry="35" fill="#FFD166"/><path d="M396 275 l-5 8 h10 z" fill="#FFD166"/><path d="M396 283 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="386" cy="230" rx="8" ry="12" fill="#ffffff" opacity=".35"/></g>
+  <circle cx="92" cy="43" r="5.0" fill="#C9A7FF" opacity="0.36"/>
+  <rect x="242" y="740" width="5" height="10" rx="1.5" fill="#FF7A59" opacity="0.67" transform="rotate(176 242 740)"/>
+  <circle cx="120" cy="104" r="5.6" fill="#5AC8A8" opacity="0.64"/>
+  <rect x="454" y="207" width="9" height="18" rx="1.5" fill="#C9A7FF" opacity="0.5" transform="rotate(53 454 207)"/>
+  <rect x="465" y="609" width="6" height="12" rx="1.5" fill="#C9A7FF" opacity="0.44" transform="rotate(312 465 609)"/>
+  <rect x="386" y="614" width="7" height="14" rx="1.5" fill="#FFD166" opacity="0.78" transform="rotate(262 386 614)"/>
+  <rect x="494" y="288" width="6" height="12" rx="1.5" fill="#C9A7FF" opacity="0.51" transform="rotate(323 494 288)"/>
+  <rect x="178" y="755" width="9" height="18" rx="1.5" fill="#FF7A59" opacity="0.39" transform="rotate(65 178 755)"/>
+  <circle cx="67" cy="414" r="3.8" fill="#FFD166" opacity="0.74"/>
+  <rect x="516" y="75" width="5" height="10" rx="1.5" fill="#FF7A59" opacity="0.68" transform="rotate(214 516 75)"/>
+  <circle cx="491" cy="528" r="3.8" fill="#FF7A59" opacity="0.81"/>
+  <circle cx="44" cy="708" r="5.0" fill="#FFD166" opacity="0.55"/>
+  <circle cx="291" cy="158" r="3.8" fill="#C9A7FF" opacity="0.42"/>
+  <rect x="4" y="656" width="7" height="14" rx="1.5" fill="#FFD166" opacity="0.43" transform="rotate(35 4 656)"/>
+  <rect x="230" y="550" width="9" height="18" rx="1.5" fill="#FF7A59" opacity="0.63" transform="rotate(15 230 550)"/>
+  <rect x="115" y="151" width="4" height="8" rx="1.5" fill="#C9A7FF" opacity="0.82" transform="rotate(130 115 151)"/>
+  <circle cx="80" cy="263" r="3.8" fill="#FFD166" opacity="0.44"/>
+  <circle cx="110" cy="657" r="4.4" fill="#FFF6F1" opacity="0.73"/>
+  <circle cx="552" cy="26" r="5.6" fill="#FF7A59" opacity="0.8"/>
+  <rect x="331" y="401" width="4" height="8" rx="1.5" fill="#FF7A59" opacity="0.46" transform="rotate(129 331 401)"/>
+  <rect x="182" y="125" width="5" height="10" rx="1.5" fill="#FFF6F1" opacity="0.59" transform="rotate(45 182 125)"/>
+  <circle cx="0" cy="652" r="5.6" fill="#FF7A59" opacity="0.66"/>
+  <circle cx="389" cy="605" r="2.5" fill="#C9A7FF" opacity="0.37"/>
+  <circle cx="38" cy="590" r="4.4" fill="#FF7A59" opacity="0.53"/>
+  <circle cx="485" cy="432" r="5.6" fill="#FFF6F1" opacity="0.69"/>
+  <rect x="168" y="176" width="6" height="12" rx="1.5" fill="#5AC8A8" opacity="0.62" transform="rotate(49 168 176)"/>
+  <g transform="translate(300.0 576.0)" text-anchor="middle">
+    <text y="0" font-family="Poppins, sans-serif" font-size="34" font-weight="800" fill="#ffffff" opacity=".95">Beatriz Lima</text>
+    <text y="30" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#ffffff" opacity=".8">Era Uma Vez · Casa de Festas</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Brinquedos">
+  <defs>
+    <linearGradient id="g3brinquedos" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4FB0C6"/><stop offset="1" stop-color="#5AC8A8"/>
+    </linearGradient>
+    <radialGradient id="g3brinquedoss" cx="50%" cy="18%" r="80%">
+      <stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g3brinquedos)"/>
+  <rect width="800" height="600" fill="url(#g3brinquedoss)"/>
+  <g><ellipse cx="176" cy="204" rx="46" ry="54" fill="#FFD166"/><path d="M176 258 l-5 8 h10 z" fill="#FFD166"/><path d="M176 266 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="160" cy="188" rx="13" ry="18" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="272" cy="168" rx="34" ry="40" fill="#9BE7D3"/><path d="M272 208 l-5 8 h10 z" fill="#9BE7D3"/><path d="M272 216 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="260" cy="156" rx="10" ry="14" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="608" cy="240" rx="52" ry="61" fill="#FFF6F1"/><path d="M608 301 l-5 8 h10 z" fill="#FFF6F1"/><path d="M608 309 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="590" cy="222" rx="15" ry="21" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="528" cy="180" rx="30" ry="35" fill="#FFD166"/><path d="M528 215 l-5 8 h10 z" fill="#FFD166"/><path d="M528 223 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="518" cy="170" rx="8" ry="12" fill="#ffffff" opacity=".35"/></g>
+  <rect x="243" y="557" width="6" height="12" rx="1.5" fill="#FFD166" opacity="0.59" transform="rotate(309 243 557)"/>
+  <circle cx="620" cy="13" r="3.8" fill="#C9A7FF" opacity="0.47"/>
+  <rect x="553" y="562" width="7" height="14" rx="1.5" fill="#C9A7FF" opacity="0.78" transform="rotate(327 553 562)"/>
+  <rect x="650" y="155" width="7" height="14" rx="1.5" fill="#5AC8A8" opacity="0.69" transform="rotate(7 650 155)"/>
+  <circle cx="163" cy="43" r="2.5" fill="#FFF6F1" opacity="0.59"/>
+  <rect x="731" y="437" width="9" height="18" rx="1.5" fill="#C9A7FF" opacity="0.57" transform="rotate(295 731 437)"/>
+  <circle cx="374" cy="99" r="3.1" fill="#FF7A59" opacity="0.46"/>
+  <circle cx="797" cy="308" r="5.0" fill="#C9A7FF" opacity="0.64"/>
+  <rect x="598" y="237" width="9" height="18" rx="1.5" fill="#FFF6F1" opacity="0.78" transform="rotate(14 598 237)"/>
+  <rect x="715" y="334" width="8" height="16" rx="1.5" fill="#5AC8A8" opacity="0.4" transform="rotate(291 715 334)"/>
+  <circle cx="648" cy="587" r="3.8" fill="#FFF6F1" opacity="0.38"/>
+  <circle cx="90" cy="352" r="4.4" fill="#FF7A59" opacity="0.36"/>
+  <rect x="787" y="425" width="4" height="8" rx="1.5" fill="#FF7A59" opacity="0.66" transform="rotate(309 787 425)"/>
+  <rect x="386" y="600" width="8" height="16" rx="1.5" fill="#FFF6F1" opacity="0.6" transform="rotate(142 386 600)"/>
+  <rect x="317" y="7" width="4" height="8" rx="1.5" fill="#FF7A59" opacity="0.62" transform="rotate(307 317 7)"/>
+  <circle cx="417" cy="298" r="3.8" fill="#5AC8A8" opacity="0.69"/>
+  <circle cx="321" cy="368" r="4.4" fill="#FFD166" opacity="0.58"/>
+  <rect x="659" y="572" width="8" height="16" rx="1.5" fill="#FF7A59" opacity="0.49" transform="rotate(259 659 572)"/>
+  <rect x="308" y="447" width="8" height="16" rx="1.5" fill="#FFF6F1" opacity="0.62" transform="rotate(155 308 447)"/>
+  <rect x="425" y="593" width="4" height="8" rx="1.5" fill="#FFF6F1" opacity="0.66" transform="rotate(192 425 593)"/>
+  <circle cx="61" cy="340" r="3.8" fill="#C9A7FF" opacity="0.81"/>
+  <rect x="755" y="501" width="8" height="16" rx="1.5" fill="#FF7A59" opacity="0.83" transform="rotate(31 755 501)"/>
+  <rect x="378" y="257" width="6" height="12" rx="1.5" fill="#C9A7FF" opacity="0.65" transform="rotate(303 378 257)"/>
+  <circle cx="372" cy="189" r="3.8" fill="#FFF6F1" opacity="0.48"/>
+  <rect x="107" y="27" width="9" height="18" rx="1.5" fill="#5AC8A8" opacity="0.51" transform="rotate(67 107 27)"/>
+  <rect x="669" y="275" width="6" height="12" rx="1.5" fill="#FFD166" opacity="0.69" transform="rotate(95 669 275)"/>
+  <g transform="translate(400.0 432.0)" text-anchor="middle">
+    <text y="0" font-family="Poppins, sans-serif" font-size="34" font-weight="800" fill="#ffffff" opacity=".95">Brinquedos</text>
+    <text y="30" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#ffffff" opacity=".8">Era Uma Vez · Casa de Festas</text>
+  </g>
+</svg>

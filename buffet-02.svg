@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-label="Doces & Salgados">
+  <defs>
+    <linearGradient id="g10comidas" x1="0" y1="0" x2="900" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9E6D"/><stop offset="1" stop-color="#FFD166"/>
+    </linearGradient>
+    <radialGradient id="g10comidass" cx="50%" cy="18%" r="80%">
+      <stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#g10comidas)"/>
+  <rect width="900" height="700" fill="url(#g10comidass)"/>
+  <g><ellipse cx="198" cy="238" rx="46" ry="54" fill="#FFF3D6"/><path d="M198 292 l-5 8 h10 z" fill="#FFF3D6"/><path d="M198 300 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="182" cy="222" rx="13" ry="18" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="306" cy="196" rx="34" ry="40" fill="#FF7A59"/><path d="M306 236 l-5 8 h10 z" fill="#FF7A59"/><path d="M306 244 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="294" cy="184" rx="10" ry="14" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="684" cy="280" rx="52" ry="61" fill="#FFE2B0"/><path d="M684 341 l-5 8 h10 z" fill="#FFE2B0"/><path d="M684 349 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="666" cy="262" rx="15" ry="21" fill="#ffffff" opacity=".35"/></g>
+  <g><ellipse cx="594" cy="210" rx="30" ry="35" fill="#FFF3D6"/><path d="M594 245 l-5 8 h10 z" fill="#FFF3D6"/><path d="M594 253 q6 14 -2 26" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" fill="none"/><ellipse cx="584" cy="200" rx="8" ry="12" fill="#ffffff" opacity=".35"/></g>
+  <circle cx="585" cy="33" r="4.4" fill="#C9A7FF" opacity="0.36"/>
+  <circle cx="832" cy="503" r="5.6" fill="#FFF6F1" opacity="0.37"/>
+  <rect x="335" y="77" width="9" height="18" rx="1.5" fill="#FFD166" opacity="0.37" transform="rotate(184 335 77)"/>
+  <circle cx="617" cy="363" r="4.4" fill="#C9A7FF" opacity="0.76"/>
+  <rect x="467" y="178" width="9" height="18" rx="1.5" fill="#FFF6F1" opacity="0.42" transform="rotate(185 467 178)"/>
+  <rect x="450" y="628" width="4" height="8" rx="1.5" fill="#C9A7FF" opacity="0.35" transform="rotate(298 450 628)"/>
+  <circle cx="199" cy="310" r="3.8" fill="#5AC8A8" opacity="0.51"/>
+  <rect x="446" y="481" width="9" height="18" rx="1.5" fill="#FF7A59" opacity="0.51" transform="rotate(299 446 481)"/>
+  <circle cx="862" cy="229" r="3.1" fill="#C9A7FF" opacity="0.37"/>
+  <circle cx="837" cy="621" r="5.0" fill="#FF7A59" opacity="0.42"/>
+  <rect x="615" y="153" width="4" height="8" rx="1.5" fill="#FF7A59" opacity="0.43" transform="rotate(226 615 153)"/>
+  <rect x="357" y="443" width="7" height="14" rx="1.5" fill="#C9A7FF" opacity="0.69" transform="rotate(125 357 443)"/>
+  <rect x="632" y="534" width="4" height="8" rx="1.5" fill="#FFD166" opacity="0.58" transform="rotate(136 632 534)"/>
+  <circle cx="676" cy="664" r="3.1" fill="#FFD166" opacity="0.74"/>
+  <circle cx="445" cy="229" r="5.0" fill="#FF7A59" opacity="0.52"/>
+  <circle cx="248" cy="81" r="4.4" fill="#FFF6F1" opacity="0.64"/>
+  <circle cx="890" cy="507" r="5.6" fill="#FFD166" opacity="0.85"/>
+  <circle cx="532" cy="494" r="4.4" fill="#5AC8A8" opacity="0.43"/>
+  <circle cx="410" cy="139" r="5.0" fill="#C9A7FF" opacity="0.52"/>
+  <circle cx="501" cy="169" r="4.4" fill="#5AC8A8" opacity="0.83"/>
+  <circle cx="848" cy="36" r="4.4" fill="#FF7A59" opacity="0.38"/>
+  <circle cx="94" cy="155" r="5.0" fill="#FF7A59" opacity="0.77"/>
+  <circle cx="142" cy="469" r="5.0" fill="#C9A7FF" opacity="0.52"/>
+  <rect x="807" y="469" width="6" height="12" rx="1.5" fill="#C9A7FF" opacity="0.61" transform="rotate(332 807 469)"/>
+  <circle cx="757" cy="243" r="5.0" fill="#FFF6F1" opacity="0.69"/>
+  <rect x="25" y="119" width="7" height="14" rx="1.5" fill="#FFF6F1" opacity="0.71" transform="rotate(126 25 119)"/>
+  <g transform="translate(450.0 504.0)" text-anchor="middle">
+    <text y="0" font-family="Poppins, sans-serif" font-size="34" font-weight="800" fill="#ffffff" opacity=".95">Doces & Salgados</text>
+    <text y="30" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#ffffff" opacity=".8">Era Uma Vez · Casa de Festas</text>
+  </g>
+</svg>
