@@ -1,0 +1,26 @@
+{
+  "name": "Era Uma Vez Casa de Festas",
+  "short_name": "Era Uma Vez",
+  "description": "Casa de festas infantil no Rio de Janeiro. Aniversários, 15 anos, mini wedding e eventos inesquecíveis.",
+  "lang": "pt-BR",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#251938",
+  "theme_color": "#FF7A59",
+  "categories": ["events", "lifestyle", "food"],
+  "icons": [
+    {
+      "src": "assets/images/logo/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

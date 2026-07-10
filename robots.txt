@@ -1,0 +1,10 @@
+# robots.txt — Era Uma Vez Casa de Festas
+User-agent: *
+Allow: /
+
+# Bloqueia páginas utilitárias da indexação
+Disallow: /obrigado.html
+Disallow: /404.html
+
+# Sitemap
+Sitemap: https://www.erauma-vez.com.br/sitemap.xml
